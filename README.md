@@ -191,12 +191,3 @@ Some labels in the circuit are in German:
 | `LadenSpeichern` | load/store |
 | `Immer` | always (unconditional jump) |
 | `Falsch` | wrong / broken |
-
----
-
-## Roadmap
-
-- [ ] Finish the ROM-based (microcoded) control unit
-- [ ] Use the free jump-condition codes (e.g. subroutine call/return)
-- [ ] Hardware support for `MUL` / `DIV`, or pseudo-instructions in the assembler
-- [ ] Output device (e.g. 7-segment display or TTY)
